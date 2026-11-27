@@ -1,0 +1,72 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f6f1fd;
+    color: #333;
+    margin: 15;
+    padding: 0 25px;
+    border: #8065b5;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #5b4b8a;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin: 0 -25px 15px;
+}
+
+h1 {
+    font-size: 40px;
+    margin: 5px;
+}
+
+header p {
+    font-size: 17px;
+    margin: 8px;
+}
+
+/* Imagem */
+img {
+    width: 260px;
+    display: inline;
+    margin: 15px auto;
+}
+
+/* Títulos */
+h2 {
+    color: #5b4b8a;
+    font-size: 25px;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+h3 {
+    color: #8065b5;
+    font-size: 19px;
+    margin-top: 12px;
+    margin-bottom: 3px;
+}
+
+/* Textos */
+p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+/* Rodapé */
+footer {
+    background-color: #5b4b8a;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin: 25px -25px 0;
+}
+
+footer p {
+    margin: 4px;
+}
+
